@@ -2,13 +2,13 @@
 
 This page presents current changes that will be included in a future release. 
 
-## Release in progress
+## ⏳ Release in progress
 
 Current version in development:
 
 - _MyJS Web Docs 1.0 (Beta-4)_
 
-## What's new?
+## 🎁 What's new?
 
 - Add [wiki pages](https://github.com/mjdocs/myJS/wiki) with release notes
 - Open _[🗽 The Voice of Inevitable Freedom](https://github.com/orgs/mjdocs/discussions/36)_ discussion for banned users
