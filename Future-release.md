@@ -10,6 +10,7 @@ Current version in development:
 
 ## 🗽 The main release tasks
 
+- [x] Launch wiki pages
 - [ ] Finish Chapter 3.3
 - [ ] Finish Chapter 3.4
 
