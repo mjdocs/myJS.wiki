@@ -5,5 +5,5 @@
 It's the [_MyJS Web Docs_](https://github.com/mjdocs/myJS) wiki! 
 
 Available wiki's pages:
-- Home
-- Future release
+- [Home](https://github.com/mjdocs/myJS/wiki)
+- [Future release](https://github.com/mjdocs/myJS/wiki/Future-release)
