@@ -8,6 +8,11 @@ Current version in development:
 
 - _MyJS Web Docs 1.0 (Beta-4)_
 
+## 🗽 The main release tasks
+
+- [ ] Finish Chapter 3.3
+- [ ] Finish Chapter 3.4
+
 ## 🎁 What's new?
 
 - Add [wiki pages](https://github.com/mjdocs/myJS/wiki) with release notes
