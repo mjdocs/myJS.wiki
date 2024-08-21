@@ -23,5 +23,7 @@ Current version in development:
 - Add _auto-registration_ with GitHub Action comment-bot
 - Update chapter: _Methodology_ with a new representation of documentation complexity
 - Add a README note about _non-commercial use_ of animated pictures
+- Add new Content block with nested chapters list for all main index chapters
+- Start new Chapter 4.1: [Environvent Record или Funarg проблема](https://github.com/mjdocs/myJS/blob/main/docs/records/Chapter_1.md)
 - ...
 - Fix minor bugs
