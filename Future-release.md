@@ -20,6 +20,8 @@ Current version in development:
 - Open _[🗽 The Voice of Inevitable Freedom](https://github.com/orgs/mjdocs/discussions/36)_ discussion for banned users
 - Update [_Code of Conduct_](https://github.com/mjdocs/myJS/blob/main/CODE_OF_CONDUCT.md), expand rules to other platforms
 - Add a new _Proposal issue_ template
-- Add _auto-registration_ with GitHub Action comment-bot 
+- Add _auto-registration_ with GitHub Action comment-bot
 - Update chapter: _Methodology_ with a new representation of documentation complexity
+- Add a README note about _non-commercial use_ of animated pictures
 - ...
+- Fix minor bugs
