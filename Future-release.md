@@ -14,5 +14,4 @@ Current version in development:
 - [ ] Finish Chapter 3.4
 
 ## 🎁 What's new?
-
-...
+- Fix [#50] issue (https://github.com/mjdocs/myJS/issues/50)
