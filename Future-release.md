@@ -11,9 +11,11 @@ Current version in development:
 ## 🗽 The main release tasks
 
 - [ ] Finish Chapter 3.3
-- [ ] Finish Chapter 3.4
+- [x] Finish Chapter 3.4
 
 ## 🎁 What's new?
 - Fix issues: [#50](https://github.com/mjdocs/myJS/issues/50), [#51](https://github.com/mjdocs/myJS/issues/51), [#55](https://github.com/mjdocs/myJS/issues/55)
 - Update a website [Main page](https://mjdocs.github.io/myJS/)
+- Complete and rename [Chapter 3.4](https://mjdocs.github.io/myJS/docs/language-beginning/algorithms) to "Algorithms under the hood".
+- Add new Chapter 5: ["Advanced algorithms"](https://mjdocs.github.io/myJS/docs/advanced-algorithms).
 - Fix minor bugs
