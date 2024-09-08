@@ -19,4 +19,6 @@ Current version in development:
 - Update a website [Main page](https://mjdocs.github.io/myJS/)
 - Complete and rename [Chapter 3.4](https://mjdocs.github.io/myJS/docs/language-beginning/algorithms) to "Algorithms under the hood".
 - Add new Chapter 5: ["Advanced algorithms"](https://mjdocs.github.io/myJS/docs/advanced-algorithms).
+- Add member page
+- Huge update About us page
 - Fix minor bugs
